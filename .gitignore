@@ -1,0 +1,30 @@
+# build output
+bin/
+obj/
+build/
+dist/
+out/
+target/
+.gradle/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+*.log
+# local config and secrets
+.env
+.env.*
+!.env.example
+local.properties
+# editors
+.idea/
+.vs/
+.vscode/
+*.user
+*.iml
+*.egg-info/
